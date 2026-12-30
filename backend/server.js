@@ -6,8 +6,16 @@ require("dotenv").config();
 
 const app = express();
 
-// Middleware
-app.use(cors());
+// Allow your deployed Vercel website
+app.use(cors({
+    origin: [
+        "https://employee-system-mern-atlas.vercel.app",
+        "https://employee-system-mern-atlas-git-main-yashwitha-portfolio.vercel.app"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    allowedHeaders: ["Content-Type"]
+}));
+
 app.use(express.json());
 
 // MongoDB Connection

@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/employees";
+const API_URL = "https://employeesystem-mern-atlas.onrender.com/api/employees";
 
 const emptyForm = {
   name: "",
